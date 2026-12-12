@@ -1,0 +1,21 @@
+.guide-menu{position:relative;letter-spacing:inherit;text-transform:none}
+.guide-menu>summary{display:flex;align-items:center;gap:6px;cursor:pointer;list-style:none;padding:14px 0;white-space:nowrap;line-height:inherit}
+.guide-menu>summary::-webkit-details-marker{display:none}
+.guide-menu>summary:focus-visible,.guide-choices a:focus-visible{outline:2px solid #82ebd9;outline-offset:3px}
+.guide-menu>summary svg{width:12px;height:12px;transition:transform .18s ease}
+.guide-menu[open]>summary svg{transform:rotate(180deg)}
+.guide-menu[open]>summary,.guide-menu>summary:hover,.guide-menu.current>summary{color:#8cf3db}
+.guide-choices{position:absolute;z-index:20;right:-20px;top:calc(100% + 3px);width:294px;max-width:calc(100vw - 42px);border:1px solid #33564f;border-radius:13px;background:#0d211d;box-shadow:0 20px 50px #0009;padding:7px;text-align:left}
+.guide-choices a{display:flex;align-items:center;gap:13px;border-radius:8px;padding:13px 10px;color:#edfffc;font:600 15px/1.35 "Segoe UI",sans-serif;letter-spacing:normal}
+.guide-choices a:hover,.guide-choices a:focus-visible,.guide-choices a[aria-current]{background:#193831}
+.guide-choices a small{display:block;color:#aacac2;font:400 13px/1.5 "Segoe UI",sans-serif}
+.guide-choices svg{width:21px;height:21px;color:#64e9ce;flex:none}
+.guide-choices a+a svg{color:#ffb390}
+.guide-choices a:after{content:"→";color:#81dccc;margin-left:auto}
+#mobile-menu .guide-menu>summary{font:500 13px/1.5 "JetBrains Mono",monospace;letter-spacing:.025em;padding:10px 0;color:#a6bab5}
+#mobile-menu .guide-choices{position:static;width:100%;max-width:none;box-shadow:none}
+@media(max-width:900px){#navigation .guide-choices{position:static;width:100%;max-width:none;box-shadow:none}#navigation .guide-menu{min-width:0}}
+@media(min-width:901px) and (max-width:1100px){.header-inner #navigation{gap:15px}}
+@media(max-width:360px){.guide-choices a{gap:8px;padding:10px 6px;font-size:14px}.guide-choices a small{font-size:12px}}
+@media(prefers-reduced-motion:no-preference){.guide-menu[open] .guide-choices{animation:guides-in .16s ease-out}@keyframes guides-in{from{opacity:0;transform:translateY(-4px)}}}
+@media(prefers-reduced-motion:reduce){.guide-menu>summary svg{transition:none}}

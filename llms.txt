@@ -19,3 +19,4 @@
 ## Resources
 
 - [A beginner’s guide to ChatGPT for business owners](https://decastromedia.agency/resources/chatgpt-for-business-owners/): Setup, example prompts, business documents, workflows and a time savings calculator.
+- [A beginner’s guide to Claude for business owners](https://decastromedia.agency/resources/claude-for-business-owners/): A worked example, five business prompts, downloadable templates, Projects, Artifacts and Cowork.
