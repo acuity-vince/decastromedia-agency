@@ -1,0 +1,20 @@
+# DeCastro Media
+
+> DeCastro Media is the trading name of De Castro Digital Solutions Ltd, a Cyprus-based consultancy led by Vince De Castro. The agency helps B2B teams plan, test and adopt AI workflows.
+
+## Company
+
+- [Home](https://decastromedia.agency/): Services, approach and business contact details.
+- [Vince De Castro](https://decastromedia.agency/about/): Background and consulting approach.
+- [Company information](https://decastromedia.agency/legal/): Registration and contact details.
+
+## Services
+
+- [AI strategy and implementation](https://decastromedia.agency/services/ai-strategy.html): Workflow assessment, tool selection and governance.
+- [Corporate AI training](https://decastromedia.agency/services/corporate-training.html): Workshops using everyday business tasks.
+- [Executive thought leadership](https://decastromedia.agency/services/thought-leadership.html): Interviews and editorial support.
+- [AEO content](https://decastromedia.agency/services/aeo-content.html): Content for AI-assisted search.
+
+## Resources
+
+- [A beginner’s guide to ChatGPT for business owners](https://decastromedia.agency/resources/chatgpt-for-business-owners/): Setup, example prompts, business documents, workflows and a time savings calculator.
