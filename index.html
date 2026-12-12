@@ -253,6 +253,16 @@ footer{border-top:1px solid #29433d;background:#091210}
 }
 @media(prefers-reduced-motion:reduce){.services-motion{display:none}}
 .header-logo{display:block;width:44px;height:44px;object-fit:contain;flex:none}
+@media(max-width:900px){
+ .frame{width:calc(100% - 56px)}
+ .header-inner{min-height:62px;grid-template-columns:1fr auto;gap:10px}
+ .nav-toggle{display:grid;place-items:center;background:#152d28;border:1px solid #365750;border-radius:8px;width:39px;height:37px}
+ nav{display:none;position:absolute;top:61px;left:0;right:0;background:#0e1c19;border-bottom:1px solid #345750;padding:9px 18px 17px;gap:1px;max-height:calc(100dvh - 61px);overflow:auto}
+ nav.open{display:grid}
+ .header-book{display:none}
+ .dropdown{position:static;width:auto;box-shadow:none;margin-bottom:6px}
+}
+@media(max-width:650px){.frame{width:calc(100% - 36px)}}
 </style>
 <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -272,7 +282,7 @@ footer{border-top:1px solid #29433d;background:#091210}
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
 <nav id="navigation" aria-label="Main navigation">
 <details class="service-menu"><summary>Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="dropdown"><a class="dropdown-all" href="#services">Explore all services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="https://decastromedia.agency/services/ai-strategy.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></svg><span>AI strategy &amp; implementation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a><a href="https://decastromedia.agency/services/corporate-training.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-5 9 5-9 5-9-5Zm4 3v5c4 3 6 3 10 0v-5m4-3v6"/></svg><span>Corporate AI training</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a><a href="https://decastromedia.agency/services/thought-leadership.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Zm4 5h8m-8 3h5"/></svg><span>Executive thought leadership</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a><a href="https://decastromedia.agency/services/aeo-content.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5m-10-13v6m-3-3h6"/></svg><span>AEO content for LLMs</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div></details>
-<a href="#approach">Approach</a><a href="#contact">Contact</a>
+<a href="#approach">Approach</a><a href="resources/chatgpt-for-business-owners/">Resources</a><a href="#contact">Contact</a>
 </nav>
 <a class="button header-book" href="https://calendly.com/decastromedia/strategy-call?back=1">Book a Strategy Call <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a></div></header>
 <main id="main">
@@ -372,7 +382,7 @@ footer{border-top:1px solid #29433d;background:#091210}
 const navigation = document.getElementById('navigation');
 const toggle = document.querySelector('.nav-toggle');
 const dropdown = document.querySelector('.service-menu');
-const mobile = matchMedia('(max-width: 650px)');
+const mobile = matchMedia('(max-width: 900px)');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const tabs = [...document.querySelectorAll('[role="tab"]')];
 
