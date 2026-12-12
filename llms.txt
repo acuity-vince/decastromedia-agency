@@ -5,7 +5,8 @@
 ## Company
 
 - [Home](https://decastromedia.agency/): Services, approach and business contact details.
-- [Vince De Castro](https://decastromedia.agency/about/): Background and consulting approach.
+- [About DeCastro Media](https://decastromedia.agency/about/): How the consultancy works with B2B teams.
+- [Vince De Castro](https://decastromedia.agency/about/vince-de-castro/): Background and consulting approach.
 - [Company information](https://decastromedia.agency/legal/): Registration and contact details.
 
 ## Services
