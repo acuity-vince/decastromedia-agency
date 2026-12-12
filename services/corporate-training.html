@@ -92,6 +92,8 @@
 <link rel="stylesheet" href="/assets/site-privacy.css">
 <script defer src="/assets/site-privacy.js"></script>
 <style>@media(min-width:768px) and (max-width:980px){nav[aria-label="Primary"]>.gap-8{gap:14px;font-size:12px}nav[aria-label="Primary"]>.btn-primary{padding-inline:10px;font-size:12px;white-space:nowrap}nav[aria-label="Primary"] img{max-width:132px;object-fit:contain}}</style>
+<link rel="stylesheet" href="/assets/enquiry.css">
+<script defer src="/assets/enquiry.js"></script>
 <link rel="stylesheet" href="/assets/resource-menu.css">
 <script defer src="/assets/resource-menu.js"></script>
 </head>
@@ -323,24 +325,26 @@
         </p>
       </div>
     </div>
-    <form class="reveal reveal-delay-1 space-y-5" action="mailto:hello@decastromedia.agency" method="post" enctype="text/plain">
+    <form class="reveal reveal-delay-1 space-y-5" data-enquiry action="https://form.taxi/s/rk3s6kok" method="post">
+<input type="hidden" name="_subject" value="DeCastro Media website request | Corporate training">
+<input type="text" name="_gotcha" tabindex="-1" hidden autocomplete="off" style="display:none">
       <div class="grid sm:grid-cols-2 gap-5">
         <div>
           <label for="name" class="block font-mono text-[12px] tracking-wide text-mist/70 mb-2">NAME</label>
-          <input class="field w-full rounded-lg px-4 py-3" type="text" id="name" name="name" placeholder="Your name" required>
+          <input class="field w-full rounded-lg px-4 py-3" type="text" id="name" name="name" maxlength="120" placeholder="Your name" required>
         </div>
         <div>
           <label for="email" class="block font-mono text-[12px] tracking-wide text-mist/70 mb-2">WORK EMAIL</label>
-          <input class="field w-full rounded-lg px-4 py-3" type="email" id="email" name="email" placeholder="you@company.com" required>
+          <input class="field w-full rounded-lg px-4 py-3" type="email" id="email" name="email" maxlength="254" placeholder="you@company.com" required>
         </div>
       </div>
       <div>
         <label for="company" class="block font-mono text-[12px] tracking-wide text-mist/70 mb-2">COMPANY</label>
-        <input class="field w-full rounded-lg px-4 py-3" type="text" id="company" name="company" placeholder="Company name">
+        <input class="field w-full rounded-lg px-4 py-3" type="text" id="company" name="company" maxlength="160" placeholder="Company name">
       </div>
       <div>
         <label for="interest" class="block font-mono text-[12px] tracking-wide text-mist/70 mb-2">WHAT DO YOU NEED?</label>
-        <select class="field w-full rounded-lg px-4 py-3" id="interest" name="interest">
+        <select class="field w-full rounded-lg px-4 py-3" id="interest" name="service">
           <option>AI strategy &amp; implementation</option>
           <option selected>Corporate AI training</option>
           <option>Executive thought leadership</option>
@@ -350,12 +354,13 @@
       </div>
       <div>
         <label for="message" class="block font-mono text-[12px] tracking-wide text-mist/70 mb-2">MESSAGE</label>
-        <textarea class="field w-full rounded-lg px-4 py-3 min-h-32 resize-y" id="message" name="message" placeholder="How big is the team, and what should they be doing with AI?"></textarea>
+        <textarea class="field w-full rounded-lg px-4 py-3 min-h-32 resize-y" id="message" name="message" maxlength="5000" placeholder="How big is the team, and what should they be doing with AI?"></textarea>
       </div>
-      <p class="dcm-contact">We use your details to answer your request. Review our <a href="/privacy-policy/">privacy policy</a> before sending. This opens a draft in your email app. Send the email there to reach us.</p>
-<button type="submit" class="btn-primary rounded-lg px-8 py-4 font-semibold w-full sm:w-auto">Open email draft</button>
+      <p class="dcm-contact">Form.taxi delivers your message to us. We’ll reply by email. Read our <a href="/privacy-policy/">privacy policy</a>.</p>
+<button type="submit" class="btn-primary rounded-lg px-8 py-4 font-semibold w-full sm:w-auto"><span>Send message</span></button>
+<p class="dcm-result" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></p>
       <p class="font-mono text-[12px] text-mist/60 tracking-wide">REPLY WITHIN ONE BUSINESS DAY</p>
-    <p class="dcm-contact">No email app? Write to <a href="mailto:hello@decastromedia.agency">hello@decastromedia.agency</a> or call <a href="tel:+35797651871">+357 9765 1871</a>.</p>
+    <p class="dcm-contact">Prefer to contact us directly? Email <a href="mailto:hello@decastromedia.agency">hello@decastromedia.agency</a> or call <a href="tel:+35797651871">+357 9765 1871</a>.</p>
 </form>
   </div>
 </section>

@@ -282,6 +282,8 @@ footer{border-top:1px solid #29433d;background:#091210}
 <link rel="stylesheet" href="/assets/site-privacy.css">
 <script defer src="/assets/site-privacy.js"></script>
 <style>@media(min-width:901px) and (max-width:1060px){.header-inner #navigation{gap:17px}.header-inner{gap:15px}}</style>
+<link rel="stylesheet" href="/assets/enquiry.css">
+<script defer src="/assets/enquiry.js"></script>
 <link rel="stylesheet" href="/assets/resource-menu.css">
 <script defer src="/assets/resource-menu.js"></script>
 </head>
@@ -375,15 +377,18 @@ footer{border-top:1px solid #29433d;background:#091210}
 <p class="contact-note">You’ll talk to <a href="/about/vince-de-castro/" style="text-decoration:underline">Vince De Castro</a>, a working CMO with 15+ years in B2B and fintech marketing.</p>
 <dl><div><dt>Email</dt><dd><a href="mailto:hello@decastromedia.agency">hello@decastromedia.agency</a></dd></div><div><dt>Based in</dt><dd>Cyprus, working across Europe</dd></div></dl>
 </div>
-<form class="contact-form reveal" id="contact-form" aria-label="Contact DeCastro Media" action="mailto:hello@decastromedia.agency" method="post" enctype="text/plain">
-<div class="form-pair"><label>Name<input name="name" required autocomplete="name" placeholder="Your name"></label><label>Work email<input type="email" name="email" required autocomplete="email" placeholder="you@company.com"></label></div>
-<label>Company<input name="company" autocomplete="organization" placeholder="Company name"></label>
+<form class="contact-form reveal" id="contact-form" aria-label="Contact DeCastro Media" data-enquiry action="https://form.taxi/s/rk3s6kok" method="post">
+<input type="hidden" name="_subject" value="DeCastro Media website request | Homepage">
+<input type="text" name="_gotcha" tabindex="-1" hidden autocomplete="off" style="display:none">
+<div class="form-pair"><label>Name<input name="name" maxlength="120" required autocomplete="name" placeholder="Your name"></label><label>Work email<input type="email" name="email" maxlength="254" required autocomplete="email" placeholder="you@company.com"></label></div>
+<label>Company<input name="company" maxlength="160" autocomplete="organization" placeholder="Company name"></label>
 <label>What do you need?<select name="service" required><option value="">Select a service</option><option>AI strategy &amp; implementation</option><option>Corporate AI training</option><option>Executive thought leadership</option><option>AEO content for LLMs</option><option>Not sure yet, let’s talk</option></select></label>
-<label>Message<textarea name="message" required rows="4" placeholder="Tell us what you’re working on"></textarea></label>
-<p class="dcm-contact">We use your details to answer your request. Review our <a href="/privacy-policy/">privacy policy</a> before sending. This opens a draft in your email app. Send the email there to reach us.</p>
-<button class="button glass-button" type="submit">Open email draft <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+<label>Message<textarea name="message" maxlength="5000" required rows="4" placeholder="Tell us what you’re working on"></textarea></label>
+<p class="dcm-contact">Form.taxi delivers your message to us. We’ll reply by email. Read our <a href="/privacy-policy/">privacy policy</a>.</p>
+<button class="button glass-button" type="submit"><span>Send message</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+<p class="dcm-result" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></p>
 
-<p class="dcm-contact">No email app? Write to <a href="mailto:hello@decastromedia.agency">hello@decastromedia.agency</a> or call <a href="tel:+35797651871">+357 9765 1871</a>.</p>
+<p class="dcm-contact">Prefer to contact us directly? Email <a href="mailto:hello@decastromedia.agency">hello@decastromedia.agency</a> or call <a href="tel:+35797651871">+357 9765 1871</a>.</p>
 </form>
 </div></section>
 </main>
@@ -491,21 +496,6 @@ if (matchMedia('(pointer: fine)').matches) {
   });
 }
 
-document.querySelector('#contact-form').addEventListener('submit', event => {
-  event.preventDefault();
-  const details = new FormData(event.currentTarget);
-  const subject = 'DeCastro Media inquiry: ' + details.get('service');
-  const body = [
-    'Name: ' + details.get('name'),
-    'Work email: ' + details.get('email'),
-    'Company: ' + details.get('company'),
-    'Service: ' + details.get('service'),
-    '',
-    details.get('message')
-  ].join('\r\n');
-  window.location.href = 'mailto:hello@decastromedia.agency?subject=' +
-    encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-});
 const motionToggles = [...document.querySelectorAll('.motion-toggle')];
 const serviceVideos = [...document.querySelectorAll('.service-video')];
 const visibleVideos = new Set();

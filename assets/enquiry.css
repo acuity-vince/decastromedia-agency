@@ -1,0 +1,7 @@
+form[data-enquiry] .dcm-result:empty{display:none}
+form[data-enquiry] .dcm-result{border-radius:10px;border:1px solid #437768;padding:14px 16px;color:#dcfff8;background:#0b3028;font:500 16px/1.5 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere;letter-spacing:normal}
+form[data-enquiry] .dcm-result[data-state="error"]{background:#31191b;border-color:#ad626c;color:#ffe5df}
+form[data-enquiry] .dcm-result:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+form[data-enquiry] button:disabled{opacity:.72;cursor:progress;transform:none}
+form[data-enquiry] .dcm-contact{overflow-wrap:anywhere}
+form[data-enquiry],form[data-enquiry] :is(input,textarea,select){min-width:0;max-width:100%}
