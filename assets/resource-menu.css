@@ -19,3 +19,7 @@
 @media(max-width:360px){.guide-choices a{gap:8px;padding:10px 6px;font-size:14px}.guide-choices a small{font-size:12px}}
 @media(prefers-reduced-motion:no-preference){.guide-menu[open] .guide-choices{animation:guides-in .16s ease-out}@keyframes guides-in{from{opacity:0;transform:translateY(-4px)}}}
 @media(prefers-reduced-motion:reduce){.guide-menu>summary svg{transition:none}}
+
+.guide-choices .finder-link svg{color:#8bf4d9}
+.guide-choices .finder-link+a svg{color:#64e9ce}
+.guide-choices .finder-link{border-bottom:1px solid #33564f;border-radius:8px 8px 0 0}
